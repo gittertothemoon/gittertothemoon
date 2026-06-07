@@ -2,7 +2,7 @@
 <p align="center">Developer & designer crafting modern web experiences from Italy.</p>
 
 <p align="center">
-  <a href="https://portfolio-pionio.vercel.app">Portfolio</a> ·
+  <a href="https://pionio.it">Portfolio</a> ·
   <a href="https://instagram.com/pionio.dev">Instagram</a> ·
   <a href="mailto:pionio.dev@gmail.com">Email</a>
 </p>
@@ -19,7 +19,7 @@ I build clean, premium interfaces and full‑stack web apps — focused on detai
 | --- | --- | --- |
 | **Where2Beach** | Crowd‑sourced beach community with live conditions and an interactive map. | [where2beach.com](https://www.where2beach.com) |
 | **FLOW Pilates Studio** | Mobile‑first landing page for a boutique Pilates studio. | [flow-pilates-studio-bo.vercel.app](https://flow-pilates-studio-bo.vercel.app) |
-| **Smoky Candle** | E‑commerce store for handcrafted candles. | [smoky-candle.vercel.app](https://smoky-candle.vercel.app) |
+| **Smoky Candle** | E‑commerce store for handcrafted candles. | [smokycandle.com](https://smokycandle.com) |
 | **Antonela's Paintings** | Portfolio and gallery for an independent artist. | [sito-arte.vercel.app](https://sito-arte.vercel.app) |
 | **Arena Barbershop** | Booking‑ready website for a local barbershop. | [arena-barbershop.vercel.app](https://arena-barbershop.vercel.app) |
 
@@ -31,6 +31,6 @@ I build clean, premium interfaces and full‑stack web apps — focused on detai
 
 Open to freelance projects and collaborations.
 
-- **Portfolio** — [portfolio-pionio.vercel.app](https://portfolio-pionio.vercel.app)
+- **Portfolio** — [pionio.it](https://pionio.it)
 - **Instagram** — [@pionio.dev](https://instagram.com/pionio.dev)
 - **Email** — [pionio.dev@gmail.com](mailto:pionio.dev@gmail.com)
